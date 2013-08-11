@@ -1,6 +1,4 @@
-# Maui
-
-## Goals
+# Goals
 
 Maui is a GNU/Linux-based operating system focused on desktop experience and ease of use with a look to the future.
 
@@ -14,7 +12,7 @@ We also want:
 
 Packages have a central role in most general-purpose GNU/Linux systems but for our goals, packages lead to fundamental architectural conflicts.
 
-## Fundamental things wrong with packages
+# Fundamental things wrong with packages
 
 Distributions are usually fine and have a lot of applications already packaged but they are not as reliable as you would like. I'm sure that most users have experienced breakage during package updates or some applications stopped working. Sometimes updates don't get enough tests, sometimes upstream libraries changed their API/ABI messing with your applications but there are deeper issues involved here.
 
@@ -35,7 +33,7 @@ The [PackageKit](http://www.packagekit.org/) project has made a valuable effort 
 
 Why is that? There's not always a 1:1 match between an application and a package and even when we are dealing with a perfect match it's possible that the package containing an application could conflict with another package, meaning that installing it will uninstall something else which might be another application, a system daemon or even a kernel.
 
-## API/ABI compatibility
+# API/ABI compatibility
 
 Updating a library or a DBus service introduces another problem: API and ABI compatibility.
 
@@ -47,7 +45,7 @@ One of the many reasons why Hawaii is using Qt is compatibility. The Qt Project 
 To be sure that a point release of an upstrea project doesn't introduce ABI changes, distributions should check the code and do a lot of tests before shipping an update.
 This is just impossible because distributions include too much stuff into their central repositories as people expect to find every toolkit, every desktop environment and every application.
 
-## Release cycle
+# Release cycle
 
 Let's analyze two very different approaches here: Ubuntu and ArchLinux.
 
@@ -61,7 +59,7 @@ With our build system we can update components during the development, perform s
 Since Maui can be entirely rebuilt from sources it's possible to update the base system with a new eglibc or gcc version without long transitions between the old base system version and the new one.
 Users will also be able to test beta versions and and rollback to the latest stable version if something is wrong.
 
-## The solution
+# The solution
 
 The solution is:
 
