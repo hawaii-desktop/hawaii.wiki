@@ -6,35 +6,47 @@ We assume that you have already built a system image following [this guide](How-
 
 ## Fetch a new version of specific components
 
-If you want to fetch a new version of some specific components use the ```ostbuild resolve``` command.
+If you want to fetch a new version of some specific components use the ```mauibuild make -n resolve``` command.
 For example if you want to fetch all the Qt modules:
 
 ```sh
-ostbuild resolve --manifest=~/git/maui/manifest.json --fetch qtbase qtjsbackend qtxmlpatterns qtdeclarative qtjsondb qtgraphicaleffects qtimageformats qtmultimedia qtsvg qttools qtpim qt3d qtconnectivity qtlocation qtsensors qtwayland qtscript qtquick1 qt-creator
+mauibuild make -n resolve -- --fetch qtbase qtjsbackend qtxmlpatterns qtdeclarative qtjsondb qtgraphicaleffects qtimageformats qtmultimedia qtsvg qttools qtpim qt3d qtconnectivity qtlocation qtsensors qtwayland qtscript qtquick1 qt-creator
 ```
 
-A subsequent ```ostbuild build``` will just build these components because they are the only one that have changed since the previous ```ostbuild resolve```.
+The resolve task will automatically start the build task if there were updates to the components. The build task will in turns run other tasks afterwards: bdiff, builddisks, zdisks.
+
+See [How to build an image](How-to-build-an-image) for more information.
 
 ## Patch a component
 
-First checkout the source code from the git mirror that ```ostbuild resolve --fetch``` made. This will automatically apply all the patches.
-
-Assuming you want to patch qtbase just do:
+For starters, create the root directory for all components overrides:
 
 ```sh
-ostbuild checkout --checkoutdir mycheckout qtbase
+mkdir -p ~/mauibuildwork/overrides/components
 ```
 
-Now enter the _mycheckout_ directory, make your changes and ```git commit``` your work every time you need it.
+Enter the directory you just created, checkout the sources and apply any patch listed in your ```manifest.json```. Now enter the checkout directory and make your changes.
+
+Running ```mauibuild make -n build``` will use your local copy and rebuild the overridden components each time it is executed.
+
+Now ```git commit``` your work, if you need to do it multiple times remember to amend the last commit if your changes are supposed to be in the very same patch, otherwise make separate commits.
 
 With the command below, every local commit you made will turn into a patch:
+
+```sh
+git format-patch -1 -s
+```
+
+You might also want to use a particular subject if you plan to send the patch upstream:
 
 ```sh
 git format-patch -1 -s --subject-prefix='PATCH][BUILD'
 ```
 
-Patch names will be in this format: <NUMBER>-<SUMMARY>.patch, where <NUMBER> is an incremental number and <SUMMARY> is the first line of the commit message.
+Patch names will be in this format: ```<NUMBER>-<SUMMARY>.patch```, where ```<NUMBER>``` is an incremental number and ```<SUMMARY>``` is the first line of the commit message.
 
-Now copy the patches to ~/git/maui/patches, rename them prepending the _qtbase_ name (see how the other patches are named), ```git add``` them, and add them to the manifest file in the _qtbase_ patches entry.
+Patches in the ```maui``` repository are accepted only with this naming convention: ```<component-name>-<slug>.patch```, where ```<component-name>``` is the component name and ```<slug>``` is a shorter representation of the summary, all lowercase with spaces replaced by dash.
+
+Now copy the patches to ~/git/maui/patches, ```git add``` them, and add them to the manifest file in the appropriate component's ```patches``` entry.
 
 More on how to create and apply patches with git [here](https://ariejan.net/2009/10/26/how-to-create-and-apply-a-patch-with-git).
