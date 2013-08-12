@@ -16,7 +16,7 @@ There are a number of ways that developers and maintainers can make contact with
 
 ## Providing Feedback and Design Ideas
 
-* Design issues with Hawaii software should be reported in the Github issue tracker. See the [complete list of modules](Modules) to find out the Github address for each of them.
+* Design issues with Hawaii software should be reported in the Github issue tracker. See the [complete list of modules](Hawaii-Modules) to find out the Github address for each of them.
 * More general feedback can be provided via mailing list.
 * If you want to discuss a particular design issue, you can contact the design team on the #maui-project IRC channel on irc.freenode.net, a conf-call might be arranged if it feels that speaking in person is better.
 
@@ -24,7 +24,7 @@ There are a number of ways that developers and maintainers can make contact with
 
 * Wiki pages:
  * [Design page template](Design-Template) - provides a model for design project wiki pages
- * [Desktop Shell](Hawaii/Design/DesktopShell)
+ * [Desktop Shell](DesktopShell-Design)
 * Design repositories, videos and images:
  * [Mockups on Github](https://github.com/hawaii-desktop/mockups)
  * [Maui on deviantART](http://mauiproject.deviantart.com/)
