@@ -12,38 +12,38 @@ See the [Get Involved](http://www.maui-project.org/get-involved/) page for an ov
 
 Things you need to know about our community.
 
-* [Governance Model](wiki/Community/Governance-Model)
+* [Governance Model](Governance-Model)
 
 ## Contributions
 
 Things you generally need to know if you want to participate with code contributions.
 
-* [Maintainers](wiki/Contributions/Maintainers)
-* [Contribution Guidelines](wiki/Contributions/Guidelines)
-* [Commit Policy](wiki/Contributions/Commit-Policy)
-* [Coding Style](wiki/Guidelines/Coding-Style)
-* [Coding Guidelines](wiki/Guidelines/Coding-Guidelines)
+* [Maintainers](Maintainers)
+* [Contribution Guidelines](Contribution-Guidelines)
+* [Commit Policy](Commit-Policy)
+* [Coding Style](Coding-Style)
+* [Coding Guidelines](Coding-Guidelines)
 
 ## Projects
 
 Maui is a Linux distribution that offers a desktop environment, Hawaii, tailored to the needs of the project, therefore we organized the project in two parts:
 
 * **Maui**
-  * [Goals and Design](wiki/Maui/Goals-and-Design)
-  * [Boot Proces](wiki/Maui/Boot-Process)
-  * [How to build an image](wiki/Maui/How-to-build-an-image)
-  * [Workflow](wiki/Maui/Workflow)
+  * [Goals and Design](Goals-and-Design)
+  * [Boot Proces](Boot-Process) [not updated, updated after deployment model 2]
+  * [How to build an image](How-to-build-an-image)
+  * [Workflow](Workflow)
 * **Hawaii**
-  * [Modules](wiki/Hawaii/Modules)
-  * [Design](wiki/Hawaii/Design)
+  * [Modules](Hawaii-Modules)
+  * [Design](Hawaii-Design)
 
 ## Schedules
 
-* [Template for feature plans](wiki/Schedules/Template)
+* [Template for feature plans](Schedules-Template)
 * **Hawaii**
-  * [Hawaii 0.2.0 Feature Plan](wiki/Schedules/Hawaii/0.2.0-Feature-Plan)
-  * [Hawaii 0.1.0 Feature Plan](wiki/Schedules/Hawaii/0.1.0-Feature-Plan)
+  * [Hawaii 0.2.0 Feature Plan](Schedules/Hawaii/0.2.0-Feature-Plan)
+  * [Hawaii 0.1.0 Feature Plan](Schedules/Hawaii/0.1.0-Feature-Plan)
 
 ## Miscellaneous
 
-* [Glossary](wiki/Glossary)
+* [Glossary](Glossary)
