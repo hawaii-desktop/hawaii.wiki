@@ -46,13 +46,13 @@ We want our desktop to be:
 
 Oxygen window theme and Faenza icon theme are used in these mockups.
 
-[[Hawaiii-Design-img/desktop.png|frame|alt=Launcher with two windows and a wallpaper|align=center]]
+[[Desktop-Shell-Design-desktop.png|frame|alt=Launcher with two windows and a wallpaper|align=center]]
 
 A desktop shell is, ﬁrst of all, a place to display and manage application windows.
 To make our desktop nicer, we add a background image: a wallpaper. By default the desktop do not display the content of a folder.
 Then we need a launcher to launch applications and manage their windows (minimize, restore, set focus).
 
-{{attachment:launcher-panel-elements.png|Elements of the launcher}}
+[[Desktop-Shell-Design-launcher-panel-elements.png|frame|alt=Elements of the launcher|align=center]]
 
 The launcher is placed on the the bottom of the screen and is always completely extended to its maximum lenght.
 It has:
@@ -67,11 +67,11 @@ The content of the launcher varies in accordance to the active virtual desktop.
 
 An option is provided to manage single windows instead of application icons:
 
-{{attachment:launcher-panel-single-windows.png|Launcher showing all the windows}}
+[[Desktop-Shell-Design-launcher-panel-single-windows.png|frame|alt=Launcher showing all the windows|align=center]]
 
 For all controls and informations handled by the desktop shell itself and not by an application, we have a panel.
 
-{{attachment:panel.png|Panel}}
+[[Desktop-Shell-Design-panel.png|frame|Panel|align=center]]
 
 It's placed on the top of the screen and is always completely extended to its maximum lenght. It has:
 
@@ -86,19 +86,19 @@ It's placed on the top of the screen and is always completely extended to its ma
 
 We propose two ideas for desktop menus:
 
-{{attachment:menus.png|Desktop menus}}
+[[Desktop-Shell-Design-menus.png|frame|alt=Desktop menus|align=center]]
 
 The application menu uses all the space available, there is no point in having to navigate through a small menu.
 
-{{attachment:appschooser.png|Applications chooser}}
+[[Desktop-Shell-Design-appschooser.png|frame|alt=Applications chooser|align=center]]
 
 Notiﬁcations appear on the top right. Notiﬁcations are intended as passive information containers, no interactivity of any kink is provided.
 
-{{attachment:notifications.png|Notifications}}
+[[Desktop-Shell-Design-notifications.png|frame|alt=Notifications|align=center]]
 
 An alternative to desktop widget is proposed for common tasks. Here is an example of a one-key-stroke-launch desktop terminal.
 
-{{attachment:desktop-tools.png|Desktop tools, terminal}}
+[[Desktop-Shell-Design-desktop-tools.png|frame|alt=Desktop tools, terminal||align=center]]
 
 ## Goals and scope
 
@@ -109,18 +109,18 @@ In our example desktop elements use the same palette as the oxygen window theme 
 
 ## Concepts
 
-Some mockups from [[GiuseppeImperato|Giuseppe Imperato]] for AppChooser, some indicators and the notification area:
+Some mockups from Giuseppe Imperato for AppChooser, some indicators and the notification area:
 
-[[attachment:AppChooser.jpg|{{attachment:AppChooser.jpg|AppChooser|width=768}}]]
+[[Desktop-Shell-Design-AppChooser.jpg]]
 
-[[attachment:Clock1.png|{{attachment:Clock1.png|Clock #1|width=200}}]]
-[[attachment:Clock2.png|{{attachment:Clock2.png|Clock #2|width=200}}]]
+[[Desktop-Shell-Design-Clock1.png|frame|alt=Clock #1]]
+[[Desktop-Shell-Design-Clock2.png|frame|alt=Clock #2]]
 
-[[attachment:User1.png|{{attachment:User1.png|User #1|width=350}}]]
-[[attachment:User2.png|{{attachment:User2.png|User #2|width=350}}]]
+[[Desktop-Shell-Design-User1.png|frame|alt=User #1]]
+[[Desktop-Shell-Design-User2.png|frame|alt=User #2]]
 
-[[attachment:NotificationArea1.png|{{attachment:NotificationArea1.png|Notification area #1|width=400}}]]
-[[attachment:NotificationArea2.png|{{attachment:NotificationArea2.png|Notification area #2|width=400}}]]
+[[Desktop-Shell-Design-NotificationArea1.png|frame|alt=Notification area #1]]
+[[Desktop-Shell-Design-NotificationArea2.png|frame|alt=Notification area #2]]
 
 ## Guidelines
 
