@@ -42,7 +42,7 @@ Maui is a Linux distribution that offers a desktop environment, Hawaii, tailored
 
 * [Template for feature plans](Schedules Template)
 * **Hawaii**
-  * [Hawaii 0.2.0](Hawaii 0.2.0)
+  * [[Hawaii 0.2.0]]
 
 ## Miscellaneous
 
