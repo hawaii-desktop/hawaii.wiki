@@ -13,10 +13,12 @@ Patches on top of qtwayland are not required anymore.
 
 Done:
 
-* Launcher with AppChooser
+* Launcher
+* AppChooser
 * Panel
 * Multi-screen fixes for shell windows
 * Notification bubbles
+* Click through notifications
 * PolicyKit agent
 * Lock screen without password request
 * Settings with changes notifications
@@ -24,9 +26,10 @@ Done:
 
 To do:
 
-* Fix how the Launcher respond to changes notifications
-* Simple task bar
-* Notifications panel
+* Animated backgrounds
+* Load standard theme from disk
+* Custom themes support
+* Bug fixes
 
 ### System Preferences
 
@@ -49,4 +52,4 @@ To do:
 
 Done:
 
-* Initial "Minimalist" style for QtQuick Controls
+* Initial "Aluminum" style for QtQuick Controls
