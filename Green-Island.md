@@ -1,17 +1,41 @@
-Green Island is Hawaii compositor for Wayland.
-It is based on the QtCompositor API from qtwayland and loads plugins that implement custom compositors.
+Green Island extends the QtCompositor API and provides QtQuick components to make Wayland compositors with Qt and QtQuick.
 
-QtCompositor is not yet ready for a desktop compositor so a C++ plugin for Weston have been made in order to advance Hawaii development until a proper replacement is in place.
+Unfortunately the QtCompositor library is not yet ready to make a compositor that can be used day to day.
+The long term plan is to use Green Island to build the Wayland compositor for Hawaii, but until it is ready we made a C++ plugin for Weston available.
 
 Green Island won't probably be able to replace the Weston plugin until Hawaii 0.5.
 
 Here's a table of features that are available from either Weston or our plugin and the corresponding status in the qtwayland and greenisland modules.
 
-|                       | Compositing | X11 | Protocol |
-|:----------------------|:-----------:|:---:|:--------:|
-| **weston**            | X           |     |          |
-| **xwayland.so**       |             | X   |          |
-| **hawaii-desktop.so** |             |     | X        |
-| **qtwayland**         | X           | -   |          |
-| **greenisland**       |             |     |          |
-| **hawaii-shell**      |             |     | -        |
+Legend:
+
+|   | Explaination                                    |
+|---|:------------------------------------------------|
+| X | Implemented                                     |
+| - | Yet to be done                                  |
+| ? | To be done, but unsure this is the right module |
+| + | Partially implemented                           |
+
+Modules:
+
+| Module                | Description                |
+|:----------------------|:---------------------------|
+| **weston**            | Weston compositor          |
+| **xwayland.so**       | XWayland plugin for Weston |
+| **cms-colord.so**     | colord plugin for Weston   |
+| **hawaii-desktop.so** | Hawaii plugin for Weston   |
+| **qtwayland**         | qtwayland module           |
+| **greenisland**       | greenisland module         |
+| **hawaii-shell**      | Hawaii compositor          |
+
+Features:
+
+|                       | Compositing | X11 | colord | Protocol | Layers | Workspaces |
+|:----------------------|:-----------:|:---:|:------:|:--------:|:------:|:----------:|
+| **weston**            | X           |     |        |          | X      |            |
+| **xwayland.so**       |             | X   |        |          |        |            |
+| **cms-colord.so**     |             |     | X      |          |        |            |
+| **hawaii-desktop.so** |             |     |        | X        | X      | X          |
+| **qtwayland**         | X           | -   | ?      |          |        |            |
+| **greenisland**       |             |     |        |          | -      |            |
+| **hawaii-shell**      |             |     |        | -        | -      | -          |
