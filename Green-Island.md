@@ -30,12 +30,16 @@ Modules:
 
 Features:
 
-|                       | Compositing | X11 | colord | Protocol | Layers | Workspaces |
-|:----------------------|:-----------:|:---:|:------:|:--------:|:------:|:----------:|
-| **weston**            | X           |     |        |          | X      |            |
-| **xwayland.so**       |             | X   |        |          |        |            |
-| **cms-colord.so**     |             |     | X      |          |        |            |
-| **hawaii-desktop.so** |             |     |        | X        | X      | X          |
-| **qtwayland**         | X           | -   | ?      |          |        |            |
-| **greenisland**       |             |     |        |          | -      |            |
-| **hawaii-shell**      |             |     |        | -        | -      | -          |
+|                | weston | xwayland.so | cms-colord.so | hawaii-desktop.so | qtwayland | greenisland | hawaii-shell |
+|:---------------|:------:|:-----------:|:-------------:|:-----------------:|:---------:|:-----------:|:------------:|
+| Compositing    | X      |             |               |                   | X         |             |              |
+| X11            |        | X           |               |                   | -         |             |              |
+| Color Profiles |        |             | X             |                   | ?         |             |              |
+| Protocols      |        |             |               | X                 |           |             | -            |
+| Layers         | X      |             |               | X                 |           | -           | -            |
+| Workspaces     |        |             |               | X                 |           |             | -            |
+| Screenshot     | X      |             |               |                   |           | -           | -            |
+| Screencast     | X      |             |               |                   |           | -           | -            |
+| Zoom           | X      |             |               | X                 | -         |             | -            |
+| Backlight      | X      |             |               | X                 | -         |             |              |
+| Sleep/Wake     | X      |             |               | X                 | -         |             |              |
