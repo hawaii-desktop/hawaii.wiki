@@ -36,6 +36,7 @@ Maui is a Linux distribution that offers a desktop environment, Hawaii, tailored
 * **Hawaii**
   * [Modules](Hawaii Modules)
   * [Design](Hawaii Design)
+  * [[Green Island]]
   * [[Wallpapers]]
 
 ## Schedules and feature plans
