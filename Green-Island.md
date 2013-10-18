@@ -1,11 +1,17 @@
 Green Island extends the QtCompositor API and provides QtQuick components to make Wayland compositors with Qt and QtQuick.
 
 Unfortunately the QtCompositor library is not yet ready to make a compositor that can be used day to day.
-The long term plan is to use Green Island to build the Wayland compositor for Hawaii, but until it is ready we made a C++ plugin for Weston available.
+The long term plan is to use Green Island to build the Wayland compositor for Hawaii, but until it is ready we make a [C++ plugin](https://github.com/hawaii-desktop/shell/tree/master/src/weston) for Weston available.
+
+The Hawaii compositor made using Green Island is [here](https://github.com/hawaii-desktop/shell/tree/master/src/compositor).
 
 Green Island won't probably be able to replace the Weston plugin until Hawaii 0.5.
+There are many tasks to do at different levels of the stack (QtCompositor, Green Island or the Hawaii compositor).
 
-Here's a table of features that are available from either Weston or our plugin and the corresponding status in the qtwayland and greenisland modules.
+We cannot switch from Weston to the Hawaii compositor until all features are provided.
+A very important feature currently missing is XWayland compatibility and that will probably be achieved upstream on the qtwayland module.
+
+Here's a table of features that are available on either Weston or our plugin and the corresponding status in the qtwayland, greenisland and hawaii-shell modules.
 
 Legend:
 
