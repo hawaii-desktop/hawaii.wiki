@@ -36,16 +36,20 @@ Modules:
 
 Features:
 
-|                | weston | xwayland.so | cms-colord.so | hawaii-desktop.so | qtwayland | greenisland | hawaii-shell |
-|:---------------|:------:|:-----------:|:-------------:|:-----------------:|:---------:|:-----------:|:------------:|
-| Compositing    | X      |             |               |                   | X         |             |              |
-| X11            |        | X           |               |                   | -         |             |              |
-| Color Profiles |        |             | X             |                   | ?         |             |              |
-| Protocols      |        |             |               | X                 |           |             | -            |
-| Layers         | X      |             |               | X                 |           | -           | -            |
-| Workspaces     |        |             |               | X                 |           |             | -            |
-| Screenshot     | X      |             |               |                   |           | -           | -            |
-| Screencast     | X      |             |               |                   |           | -           | -            |
-| Zoom           | X      |             |               | X                 | -         |             | -            |
-| Backlight      | X      |             |               | X                 | -         |             |              |
-| Sleep/Wake     | X      |             |               | X                 | -         |             |              |
+|                         | weston | xwayland.so | cms-colord.so | hawaii-desktop.so | qtwayland | greenisland | hawaii-shell |
+|:------------------------|:------:|:-----------:|:-------------:|:-----------------:|:---------:|:-----------:|:------------:|
+| Compositing             | X      |             |               |                   | X         |             |              |
+| X11                     |        | X           |               |                   | -         |             |              |
+| Color Profiles          |        |             | X             |                   | ?         |             |              |
+| Protocols               |        |             |               | X                 |           |             | -            |
+| hawaii.xml              |        |             |               | X                 |           |             | +            |
+| input-method.xml        |        |             |               | +                 |           |             | -            |
+| notification-daemon.xml |        |             |               | X                 |           |             | -            |
+| screensaver.xml         |        |             |               | X                 |           |             | -            |
+| Layers                  | X      |             |               | X                 |           | -           | -            |
+| Workspaces              |        |             |               | X                 |           |             | -            |
+| Screenshot              | X      |             |               |                   |           | -           | -            |
+| Screencast              | X      |             |               |                   |           | -           | -            |
+| Zoom                    | X      |             |               | X                 | -         |             | -            |
+| Backlight               | X      |             |               | X                 | -         |             |              |
+| Sleep/Wake              | X      |             |               | X                 | -         |             |              |
