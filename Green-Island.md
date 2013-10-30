@@ -41,12 +41,19 @@ Features:
 | **Compositing**           | X      |             |               |                   | X         |             |              |
 | **X11**                   |        | X           |               |                   | -         |             |              |
 | **Color Profiles**        |        |             | X             |                   | ?         |             |              |
+| **Layers**                | X      |             |               | X                 |           | -           | -            |
 | **Protocols**             |        |             |               | X                 |           |             | -            |
 | _hawaii.xml_              |        |             |               | X                 |           |             | +            |
 | _input-method.xml_        |        |             |               | +                 |           |             | -            |
 | _notification-daemon.xml_ |        |             |               | X                 |           |             | -            |
 | _screensaver.xml_         |        |             |               | X                 |           |             | -            |
-| **Layers**                | X      |             |               | X                 |           | -           | -            |
+| **Effects**               |        |             |               | X                 |           |             | -            |
+| _FadeMoving_              |        |             |               | X                 |           |             | -            |
+| _GridDesktops_            |        |             |               | X                 |           |             | -            |
+| _Minimize_                |        |             |               | X                 |           |             | -            |
+| _Opacity_                 |        |             |               | X                 |           |             | -            |
+| _Scale_                   |        |             |               | X                 |           |             | -            |
+| _Zoom_                    |        |             |               | X                 |           |             | -            |
 | **Workspaces**            |        |             |               | X                 |           |             | -            |
 | **Screenshot**            | X      |             |               |                   |           | -           | -            |
 | **Screencast**            | X      |             |               |                   |           | -           | -            |
