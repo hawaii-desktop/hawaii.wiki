@@ -17,6 +17,7 @@ Also install the following packages:
  * python-gi
  * fontconfig
  * elfutils
+ * bc
 
 If you build disk images you will also need:
 
