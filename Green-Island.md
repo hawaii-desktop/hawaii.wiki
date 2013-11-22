@@ -44,7 +44,8 @@ Features:
 | **Layers**                | X      |             |               | X                 |           | -           | -            |
 | **Protocols**             |        |             |               | X                 |           |             | -            |
 | _hawaii.xml_              |        |             |               | X                 |           |             | +            |
-| _input-method.xml_        |        |             |               | +                 |           |             | -            |
+| _input-method.xml_        |        |             |               | +                 | [X](https://codereview.qt-project.org/#change,69974)     |             | -            |
+| _text.xml_                |        |             |               | +                 | [X](https://codereview.qt-project.org/#change,69974)     |             | -            |
 | _notification-daemon.xml_ |        |             |               | X                 |           |             | -            |
 | _screensaver.xml_         |        |             |               | X                 |           |             | -            |
 | **Effects**               |        |             |               | X                 |           |             | -            |
