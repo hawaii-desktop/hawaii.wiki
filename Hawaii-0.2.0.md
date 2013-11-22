@@ -23,13 +23,13 @@ Done:
 * Lock screen without password request
 * Settings with changes notifications
 * Weston plugin written in C++ with Exposé-like effect and windows animations
+* Load standard theme from disk
+* Custom themes support
+* Bug fixes
 
 To do:
 
 * Animated backgrounds
-* Load standard theme from disk
-* Custom themes support
-* Bug fixes
 
 ### System Preferences
 
