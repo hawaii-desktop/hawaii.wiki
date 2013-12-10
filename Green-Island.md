@@ -39,16 +39,32 @@ Features:
 |                           | weston | xwayland.so | cms-colord.so | hawaii-desktop.so | qtwayland | greenisland | hawaii-shell |
 |:--------------------------|:------:|:-----------:|:-------------:|:-----------------:|:---------:|:-----------:|:------------:|
 | **Compositing**           | X      |             |               |                   | X         |             |              |
+| **Idle and inhibit**      | X      |             |               |                   |           | +           |              |
 | **X11**                   |        | X           |               |                   | -         |             |              |
 | **Color Profiles**        |        |             | X             |                   | ?         |             |              |
 | **Layers**                | X      |             |               | X                 |           | -           | -            |
 | **Protocols**             |        |             |               | X                 |           |             | -            |
 | _hawaii.xml_              |        |             |               | X                 |           |             | +            |
+| -> _Surface roles_        |        |             |               | X                 |           |             | +            |
+| -> _Custom position_      |        |             |               | X                 |           |             | X            |
+| -> _Available geometry_   |        |             |               | X                 |           |             | -            |
+| -> _Key bindings_         |        |             |               | X                 |           |             | X            |
+| -> _Window tracking_      |        |             |               | X                 |           |             | X            |
+| -> _Popups_               |        |             |               | X                 |           |             | -            |
+| -> _Modal dialogs_        |        |             |               | X                 |           |             | -            |
+| -> _Minimize and restore_ |        |             |               | X                 |           |             | -            |
+| -> _Workspaces_           |        |             |               | X                 |           |             | -            |
+| -> _Element grabbing_     |        |             |               | X                 |           |             | -            |
+| -> _Grab cursor_          |        |             |               | X                 |           |             | -            |
+| -> _Lock screen_          |        |             |               | X                 |           |             | -            |
+| -> _Windows switching_    |        |             |               | X                 |           |             | -            |
 | _input-method.xml_        |        |             |               | +                 | [X](https://codereview.qt-project.org/#change,69974)     |             | -            |
 | _text.xml_                |        |             |               | +                 | [X](https://codereview.qt-project.org/#change,69974)     |             | -            |
 | _notification-daemon.xml_ |        |             |               | X                 |           |             | -            |
 | _screensaver.xml_         |        |             |               | X                 |           |             | -            |
 | **Effects**               |        |             |               | X                 |           |             | -            |
+| _MapSurface_              |        |             |               | X                 |           | X           |              |
+| _UnmapSurface_            |        |             |               | X                 |           | X           |              |
 | _FadeMoving_              |        |             |               | X                 |           |             | -            |
 | _GridDesktops_            |        |             |               | X                 |           |             | -            |
 | _Minimize_                |        |             |               | X                 |           |             | -            |
