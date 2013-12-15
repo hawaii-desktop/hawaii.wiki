@@ -39,7 +39,7 @@ Features:
 |                           | weston | xwayland.so | cms-colord.so | hawaii-desktop.so | qtwayland | greenisland | hawaii-shell |
 |:--------------------------|:------:|:-----------:|:-------------:|:-----------------:|:---------:|:-----------:|:------------:|
 | **Compositing**           | X      |             |               |                   | X         |             |              |
-| **Idle and inhibit**      | X      |             |               |                   |           | +           |              |
+| **Idle and inhibit**      | X      |             |               |                   |           | X           |              |
 | **X11**                   |        | X           |               |                   | -         |             |              |
 | **Color Profiles**        |        |             | X             |                   | ?         |             |              |
 | **Layers**                | X      |             |               | X                 |           | -           | -            |
@@ -50,13 +50,13 @@ Features:
 | -> _Available geometry_   |        |             |               | X                 |           |             | -            |
 | -> _Key bindings_         |        |             |               | X                 |           |             | X            |
 | -> _Window tracking_      |        |             |               | X                 |           |             | X            |
-| -> _Popups_               |        |             |               | X                 |           |             | -            |
+| -> _Popups_               |        |             |               | X                 |           |             | X            |
 | -> _Modal dialogs_        |        |             |               | X                 |           |             | -            |
 | -> _Minimize and restore_ |        |             |               | X                 |           |             | -            |
 | -> _Workspaces_           |        |             |               | X                 |           |             | -            |
-| -> _Element grabbing_     |        |             |               | X                 |           |             | -            |
+| -> _Element grabbing_     |        |             |               | X                 |           |             | X            |
 | -> _Grab cursor_          |        |             |               | X                 |           |             | -            |
-| -> _Lock screen_          |        |             |               | X                 |           |             | -            |
+| -> _Lock screen_          |        |             |               | X                 |           |             | X            |
 | -> _Windows switching_    |        |             |               | X                 |           |             | -            |
 | _input-method.xml_        |        |             |               | +                 | [X](https://codereview.qt-project.org/#change,69974)     |             | -            |
 | _text.xml_                |        |             |               | +                 | [X](https://codereview.qt-project.org/#change,69974)     |             | -            |
