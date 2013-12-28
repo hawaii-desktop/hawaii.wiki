@@ -12,7 +12,7 @@ The instructions in this tutorial require a bash shell.
 
 ## Qt build from sources
 
-If your distribution doesn't carry a Qt version with EGL support you won't be able to build qtwayland.
+If your distribution doesn't carry a Qt version with EGL support you won't be able to build a working qtwayland.
 In this case you should build Qt by yourself following this [tutorial](http://qt-project.org/wiki/Building_Qt_5_from_Git) but remember to pass the ```-opengl es2``` argument to ```./configure``` and also the ```-prefix``` argument in order to install Qt into another location.
 
 Here's an example:
