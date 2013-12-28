@@ -5,6 +5,7 @@ Hawaii 0.2.0 requires:
  * Qt 5.2 with EGL support
  * The qtwayland module (not yet part of Qt)
  * Wayland 1.3 and Weston 1.3
+ * CMake 2.8.12
  * DConf
  * Polkit-Qt-1
 
