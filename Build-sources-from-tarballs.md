@@ -11,6 +11,25 @@ Hawaii 0.2.0 requires:
 
 The instructions in this tutorial require a bash shell.
 
+## Check whether your Qt copy has EGL support
+
+Some distributions already have Qt 5.2, however most (if not all) of them don't support EGL.
+To check whether EGL support is available:
+
+```
+grep -rn egl $YOUR_QT_DIR/mkspecs/qconfig.pri
+```
+
+If EGL support available you should see a QT_CONFIG line with the "egl" word highlighted.
+
+Replace $YOUR_QT_DIR with your Qt path, for example on Fedora 20:
+
+```
+grep -rn egl /usr/lib64/qt5/mkspecs/qconfig.pri
+```
+
+reveals that no EGL support is available.
+
 ## Qt build from sources
 
 If your distribution doesn't carry a Qt version with EGL support you won't be able to build a working qtwayland.
