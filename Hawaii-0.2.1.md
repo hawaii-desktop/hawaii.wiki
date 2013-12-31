@@ -3,6 +3,7 @@ This is Hawaii feature plan and notes about this release.
 The plan is to release improvements and some new features.
 
 This version will require Qt 5.2.x.
+
 Since Wayland/Weston 1.4 will be released before Hawaii we need to add compatibility to it and remove compatibility with Weston 1.2. Whether we'll be compatible with Weston 1.3 is not decided yet.
 
 ## Features
@@ -18,7 +19,7 @@ Create a simple screen saver application and implement the wl_screensaver interf
 
 ## Animated wallpapers
 
-Complete support for animated wallpapers:
+Complete support for animated wallpapers.
 
 **Modules:** hawaii-shell, hawaii-wallpapers
 
