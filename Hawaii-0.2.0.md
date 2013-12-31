@@ -44,7 +44,7 @@ To do:
 
 ### Icon themes
 
-To do:
+Done:
 
 * Update symbolic icons
 
