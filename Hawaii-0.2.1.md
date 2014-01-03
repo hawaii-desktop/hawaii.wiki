@@ -25,3 +25,24 @@ Complete support for animated wallpapers.
 
 **Issues:**
  * https://github.com/mauios/hawaii-wallpapers/issues/4
+
+## Translations for Hawaii Shell
+
+Enable translations in Hawaii Shell.
+
+**Modules:** hawaii-shell
+
+**Issues:**
+ * https://github.com/mauios/hawaii-shell/issues/121
+
+## Various shell improvements
+
+Small improvements to Hawaii Shell.
+
+**Modules:** hawaii-shell
+
+**Issues:**
+ * https://github.com/mauios/hawaii-shell/issues/112
+ * https://github.com/mauios/hawaii-shell/issues/113
+ * https://github.com/mauios/hawaii-shell/issues/119
+ * https://github.com/mauios/hawaii-shell/issues/120
