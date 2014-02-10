@@ -1,0 +1,108 @@
+This is Hawaii feature plan and notes about this release.
+
+The plan is to release improvements and some new features.
+
+This version will require Qt 5.2.x, Wayland/Weston 1.4.
+Compatibility with Weston < 1.4.x will be removed.
+
+## Features
+
+## Weston 1.4 support
+
+Weston 1.4 introduced some changes and the plugin need to be ported.
+As part of this task, Weston < 1.4.x support will be removed.
+
+**Modules:** hawaii-shell
+
+**Issues:**
+ * https://github.com/mauios/hawaii-shell/issues/116
+
+## Screen saver
+
+Create a simple screen saver application and implement the wl_screensaver interface on both the Weston plugin and the QML compositor.
+
+**Modules:** hawaii-shell
+
+**Issues:**
+ * https://github.com/mauios/hawaii-shell/issues/117
+
+## Animated wallpapers
+
+Complete support for animated wallpapers.
+
+**Modules:** hawaii-shell, hawaii-wallpapers
+
+**Issues:**
+ * https://github.com/mauios/hawaii-wallpapers/issues/4
+
+## Translations for Hawaii Shell
+
+Enable translations in Hawaii Shell.
+
+**Modules:** hawaii-shell
+
+**Issues:**
+ * https://github.com/mauios/hawaii-shell/issues/121
+
+## Various shell improvements
+
+Small improvements to Hawaii Shell such as support for screens added or removed, style improvements, flat style, enable QML debugger, some cleanup and fixes.
+
+**Modules:** hawaii-shell
+
+**Issues:**
+ * https://github.com/mauios/hawaii-shell/issues/40
+ * https://github.com/mauios/hawaii-shell/issues/112
+ * https://github.com/mauios/hawaii-shell/issues/113
+ * https://github.com/mauios/hawaii-shell/issues/119
+ * https://github.com/mauios/hawaii-shell/issues/120
+ * https://github.com/mauios/hawaii-shell/issues/125
+ * https://github.com/mauios/hawaii-shell/issues/126
+ * https://github.com/mauios/hawaii-shell/issues/127
+ * https://github.com/mauios/hawaii-shell/issues/133
+ * https://github.com/mauios/hawaii-shell/issues/136
+
+## Better panel management
+
+Create a Wayland protocol for panels so that the compositor can know about position, alignment and size. With this in place, the compositor will be able to do animations when the location changes in a future release.
+
+Also add a configuration window for panels.
+
+**Modules:** hawaii-shell
+
+**Issues:**
+ * https://github.com/mauios/hawaii-shell/issues/31
+ * 
+
+## Modularization and on the fly layout switch
+
+One of the Hawaii goals from the beginning was to make a desktop environment that adapts itself to the device it is running on. To do so the shell code needs to be more modular.
+This work will also introduce desktop elements that can be rearranged and placed on panels and desktop, however this feature will not be complete for this release and will be further developed on next iterations.
+
+**Modules:** hawaii-shell
+
+**Issues:**
+ * https://github.com/mauios/hawaii-shell/issues/69
+ * https://github.com/mauios/hawaii-shell/issues/122
+ * https://github.com/mauios/hawaii-shell/issues/129
+
+## Move notifications into a separate daemon
+
+In order to make Hawaii more modular, notifications will be moved into a separate daemon. While here we'll do some improvements to the notifications code and add systemd notification support.
+
+**Modules:** hawaii-shell
+
+**Issues:**
+ * https://github.com/mauios/hawaii-shell/issues/123
+ * https://github.com/mauios/hawaii-shell/issues/135
+ * https://github.com/mauios/hawaii-shell/issues/138
+
+## Move components such as dialos, popups and such into a QML module
+
+More things will be moved out the shell process, for example the PolicyKit agent.
+Before doing so we need to make components available to external processes.
+
+**Modules:** hawaii-shell
+
+**Issues:**
+ * https://github.com/mauios/hawaii-shell/issues/124
