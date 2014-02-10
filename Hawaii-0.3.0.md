@@ -17,6 +17,52 @@ As part of this task, Weston < 1.4.x support will be removed.
 **Issues:**
  * https://github.com/mauios/hawaii-shell/issues/116
 
+## Weston plugin refactoring
+
+Move some code to specific cpp/h files.
+
+**Modules:** hawaii-shell
+
+**Issues:**
+ * https://github.com/mauios/hawaii-shell/issues/131
+
+## Compositor and window management improvements
+
+Improve overlays and application window protocol.
+
+**Modules:** hawaii-shell
+
+**Issues:**
+ * https://github.com/mauios/hawaii-shell/issues/76
+ * https://github.com/mauios/hawaii-shell/issues/132
+
+## Trusted clients support
+
+Add a way to put clients in a whitelist for some Wayland interfaces.
+
+**Modules:** hawaii-shell
+
+**Issues:**
+ * https://github.com/mauios/hawaii-shell/issues/137
+
+## Notify systemd when the compositor starts
+
+Use the sd_notify API to notify systemd.
+
+**Modules:** hawaii-shell
+
+**Issues:**
+ * https://github.com/mauios/hawaii-shell/issues/140
+
+## Add support for systemd --user
+
+Create systemd services and targets to make Hawaii available to systemd --user.
+
+**Modules:** hawaii-shell
+
+**Issues:**
+ * https://github.com/mauios/hawaii-shell/issues/142
+
 ## Screen saver
 
 Create a simple screen saver application and implement the wl_screensaver interface on both the Weston plugin and the QML compositor.
@@ -72,7 +118,7 @@ Also add a configuration window for panels.
 
 **Issues:**
  * https://github.com/mauios/hawaii-shell/issues/31
- * 
+ * https://github.com/mauios/hawaii-shell/issues/128
 
 ## Modularization and on the fly layout switch
 
@@ -85,6 +131,8 @@ This work will also introduce desktop elements that can be rearranged and placed
  * https://github.com/mauios/hawaii-shell/issues/69
  * https://github.com/mauios/hawaii-shell/issues/122
  * https://github.com/mauios/hawaii-shell/issues/129
+ * https://github.com/mauios/hawaii-shell/issues/130
+ * https://github.com/mauios/hawaii-shell/issues/134
 
 ## Move notifications into a separate daemon
 
