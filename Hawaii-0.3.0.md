@@ -89,6 +89,7 @@ Enable translations in Hawaii Shell.
 
 **Issues:**
  * https://github.com/mauios/hawaii-shell/issues/121
+ * https://github.com/mauios/hawaii-shell/issues/145
 
 ## Various shell improvements
 
@@ -133,6 +134,7 @@ This work will also introduce desktop elements that can be rearranged and placed
  * https://github.com/mauios/hawaii-shell/issues/129
  * https://github.com/mauios/hawaii-shell/issues/130
  * https://github.com/mauios/hawaii-shell/issues/134
+ * https://github.com/mauios/hawaii-shell/issues/144
 
 ## Move notifications into a separate daemon
 
