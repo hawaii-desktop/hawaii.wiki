@@ -75,21 +75,29 @@ Create a simple screen saver application and implement the wl_screensaver interf
 ## Animated wallpapers
 
 Complete support for animated wallpapers.
+In order to do so we need to load different backgrounds with plugins.
+The shell will create a background view that loads the currently configured background plugin. The desktop view will be a window on top of the background with controls and views implemented by the shell handler.
+Desktop views takes only the available space (that is, screen size without panels).
+With this setup, the compositor will be able to show only the background without desktop controls when the session is locked.
+Background plugins will also have a QML component for preferences that will be loaded by the System Preferences module.
 
-**Modules:** hawaii-shell, hawaii-wallpapers
+**Modules:** hawaii-shell, hawaii-wallpapers, hawaii-system-preferences
 
 **Issues:**
+ * https://github.com/mauios/hawaii-shell/issues/68
  * https://github.com/mauios/hawaii-wallpapers/issues/4
+ * https://github.com/mauios/hawaii-system-preferences/issues/19
 
-## Translations for Hawaii Shell
+## Translations improvements
 
-Enable translations in Hawaii Shell.
+Enable translations in Hawaii Shell and improve the translation system in other modules as well.
 
-**Modules:** hawaii-shell
+**Modules:** hawaii-shell, hawaii-system-preferences
 
 **Issues:**
  * https://github.com/mauios/hawaii-shell/issues/121
  * https://github.com/mauios/hawaii-shell/issues/145
+ * https://github.com/mauios/hawaii-system-preferences/issues/26
 
 ## Various shell improvements
 
