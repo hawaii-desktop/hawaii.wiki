@@ -155,6 +155,15 @@ In order to make Hawaii more modular, notifications will be moved into a separat
  * https://github.com/mauios/hawaii-shell/issues/135
  * https://github.com/mauios/hawaii-shell/issues/138
 
+## Separate PolicyKit agent from the shell
+
+The modularization effort involves the PolicyKit agent too.
+
+**Modules:** hawaii-shell
+
+**Issues:**
+ * https://github.com/mauios/hawaii-shell/issues/146
+
 ## Move components such as dialos, popups and such into a QML module
 
 More things will be moved out the shell process, for example the PolicyKit agent.
