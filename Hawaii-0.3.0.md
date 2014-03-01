@@ -173,3 +173,12 @@ Before doing so we need to make components available to external processes.
 
 **Issues:**
  * https://github.com/mauios/hawaii-shell/issues/124
+
+## Preferences improvements
+
+Improvements to System Preferences.
+
+**Modules:** hawaii-system-preferences
+
+**Issues:**
+ * https://github.com/mauios/hawaii-system-preferences/issues/27
