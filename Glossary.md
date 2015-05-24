@@ -1,4 +1,4 @@
-Maui often use a number of terms that are unfamiliar to Windows and Mac users and even other other Linux users.
+Hawaii often use a number of terms that are unfamiliar to Windows and Mac users and even other other Linux users.
 
 This glossary tries to list all the relevant terms and their explaination.
 

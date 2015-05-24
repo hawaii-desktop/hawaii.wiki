@@ -27,5 +27,5 @@ There are a number of ways that developers and maintainers can make contact with
  * [Desktop Shell](DesktopShell-Design)
 * Design repositories, videos and images:
  * [Mockups on Github](https://github.com/hawaii-desktop/mockups)
- * [Maui on deviantART](http://mauiproject.deviantart.com/)
- * [YouTube channel](http://www.youtube.com/user/MauiDesktop)
+ * [Hawaii on deviantART](http://mauiproject.deviantart.com/)
+ * [YouTube channel](http://www.youtube.com/user/HawaiiDesktop)

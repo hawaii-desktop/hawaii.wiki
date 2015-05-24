@@ -1,6 +1,6 @@
 # Goals
 
-Maui is a GNU/Linux-based operating system focused on desktop experience and ease of use with a look to the future.
+Hawaii is a GNU/Linux-based operating system focused on desktop experience and ease of use with a look to the future.
 
 We want to offer a lightweight and modular desktop environment with a user interface tailored for the device (desktop, tablet and even phone) on which it runs.
 
@@ -56,7 +56,7 @@ Developers need their time to create software, rushing in a less than 6 months i
 
 Releasing a major version every year seems a good compromise. In a year there's time to bake new features and test them.
 With our build system we can update components during the development, perform some automated QA testing and ship the update to the wilde when it's ready.
-Since Maui can be entirely rebuilt from sources it's possible to update the base system with a new eglibc or gcc version without long transitions between the old base system version and the new one.
+Since Hawaii can be entirely rebuilt from sources it's possible to update the base system with a new eglibc or gcc version without long transitions between the old base system version and the new one.
 Users will also be able to test beta versions and and rollback to the latest stable version if something is wrong.
 
 # The solution

@@ -1,16 +1,16 @@
-The Maui Governance Model
+The Hawaii Governance Model
 =========================
 
 Overview
 --------
 
-The Maui Project is a meritocratic, consensus-based community interested in developing a Linux-based desktop system.
+The Hawaii Project is a meritocratic, consensus-based community interested in developing a Linux-based desktop system.
 
-Anyone who shares that interest can join the community, participate in its decision making processes, and contribute to Maui's development.
+Anyone who shares that interest can join the community, participate in its decision making processes, and contribute to Hawaii's development.
 
 This document describes the current "governance model" for the Project, i.e. the five levels of participation and how community members get involved in making decisions.
 
-The model will probably change as the Maui Project and its community develop.
+The model will probably change as the Hawaii Project and its community develop.
 
 Objectives
 ----------
@@ -26,7 +26,7 @@ The five levels of involvement: Users, Contributors, Approvers, Maintainers and 
 
 Users are community members who have a need for the Project. They are the most important members of the community and without them the Project would have no purpose. Anyone can be a User; there are no special requirements.
 
-The Maui Project asks its Users to participate in the community as actively as possible. Common User contributions will include:
+The Hawaii Project asks its Users to participate in the community as actively as possible. Common User contributions will include:
 
 * Evangelizing about the Project (e.g. a link on a website and word-of-mouth awareness raising)
 * Giving the community feedback from a User perspective, and being courteous and constructive when doing so
@@ -159,7 +159,7 @@ For lazy consensus to be effective, a reasonable amount of time should pass befo
 
 ### Contribution process ###
 
-The new process is documented in the Maui Contribution Guidelines
+The new process is documented in the Hawaii Contribution Guidelines
 
 
 *Based on the Qt Governance Model which in turn is based on the Meritocratic Governance Model [oss-watch.ac.uk] OSS-Watch template.*

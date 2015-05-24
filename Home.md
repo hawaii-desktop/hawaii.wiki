@@ -1,6 +1,6 @@
 Welcome to the Hawaii wiki!
 
-The Hawaii Project is a meritocratic consensus-based community interested in Hawaii. Anyone who shares that interest can join the community, participate in its decision making processes, and contribute to Maui's development.
+The Hawaii Project is a meritocratic consensus-based community interested in Hawaii. Anyone who shares that interest can join the community, participate in its decision making processes, and contribute to Hawaii's development.
 
 This is Hawaii development and community organization space.
 

@@ -1,10 +1,10 @@
-To build images you need mauibuild which is the Maui build system, takes care of building the Yocto base system and all the components specified by a manifest JSON file into their own tree.
+To build images you need mauibuild which is the Hawaii build system, takes care of building the Yocto base system and all the components specified by a manifest JSON file into their own tree.
 
 # Prepare the environment
 
 ## Prerequisites
 
-Maui base system is based on [Poky 9.x (dylan)](https://www.yoctoproject.org/download/yocto-project-14-poky-90),
+Hawaii base system is based on [Poky 9.x (dylan)](https://www.yoctoproject.org/download/yocto-project-14-poky-90),
 install the **Essential** packages as explained in the [Required Packages for the Host Development System](http://www.yoctoproject.org/docs/1.4/poky-ref-manual/poky-ref-manual.html#required-packages-for-the-host-development-system) section of the reference manual before preceding.
 
 You can also read the [quick start](https://www.yoctoproject.org/docs/1.4/yocto-project-qs/yocto-project-qs.html) guide to learn more about Yocto.
@@ -221,7 +221,7 @@ The command below will mirror all the upstream git repositories and will make a 
 mauibuild make -n resolve -u -- --fetch-all
 ```
 
-Components fetched by a typical Maui 0.1 build takes at least 2.2 GB.
+Components fetched by a typical Hawaii 0.1 build takes at least 2.2 GB.
 
 The above command output is something like:
 
@@ -258,7 +258,7 @@ Tree names are in the ```<osname>/buildmaster/<arch>-<name>``` format where:
 * ```<arch>``` is the architecture (at this moment only x86_64 is supported), possible values are x86_64 and i686
 * ```<name>``` is the target name, possible values are: runtime, runtime-debug, devel and devel-debug
 
-A fresh Maui 0.1 build takes about 6 hours on an Intel i5 2300 (download time not included) and produces a 4.5 GB OSTree repository.
+A fresh Hawaii 0.1 build takes about 6 hours on an Intel i5 2300 (download time not included) and produces a 4.5 GB OSTree repository.
 
 Since tasks are chained after build other tasks will run:
 
