@@ -1,4 +1,8 @@
 Here's a list of wallpapers in several categories.
+Web sites with wallpapers under CC licenses:
+* https://www.flickr.com/photos/codex41/albums/72157635488546968/with/9728393404/
+* https://www.flickr.com/photos/codex41/albums/72157635481250955
+* https://www.flickr.com/photos/codex41/sets/72157635481175707
 
 **Rocks and stones**
 
