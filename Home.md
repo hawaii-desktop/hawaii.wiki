@@ -45,7 +45,8 @@ The ultimate goal is also to made atomic upgrades and bundles be available to us
 ## Schedules and feature plans
 
 * [Template for feature plans](Schedules Template)
-* **Hawaii**
+* **Planning**
+  * [[Roadmap to Hawaii 0.7.0]]
   * [[Hawaii 0.3.0]]
   * [[Hawaii 0.2.0]]
 
