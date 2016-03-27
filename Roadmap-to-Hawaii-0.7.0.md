@@ -28,6 +28,7 @@ document that will be updated until this version is released.
 ## Features partially implemented
 
 * Port to Qt.labs.controls
+* Make the images installable: blocked by Calamares 1.x crash
 
 ## Features not yet implemented
 
