@@ -23,7 +23,8 @@ document that will be updated until this version is released.
 * Disable ptrace for more security
 * Load shell QML code from resources for more security
 * Disable frame callbacks on powered off outputs
-* Implement libinput absolute motion
+* Implement libinput absolute position motion
+* Improve present windows effect layout
 
 ## Features partially implemented
 
