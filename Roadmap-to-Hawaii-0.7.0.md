@@ -25,6 +25,7 @@ document that will be updated until this version is released.
 * Disable frame callbacks on powered off outputs
 * Implement libinput absolute position motion
 * Improve present windows effect layout
+* Lock session turns the screen off
 
 ## Features partially implemented
 
@@ -35,3 +36,4 @@ document that will be updated until this version is released.
 
 * systemd idle inhibit/uninhibit
 * Set session as idle with systemd
+* User interface for missing system preferences applets
