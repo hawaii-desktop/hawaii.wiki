@@ -5,7 +5,7 @@ document that will be updated until this version is released.
 
 * Port to QtWaylandCompositor
 * New compositor API that takes advantage of QtWaylandCompositor
-* Window manager compositor that unifies wl_shell, xdg_shell, gtk_shell
+* Window manager component that unifies wl_shell, xdg_shell, gtk_shell
 * Customizable window animations via QML code
 * Qt-style API for Wayland clients
 * Screenshooter protocol and client/server implementation
