@@ -31,9 +31,11 @@ document that will be updated until this version is released.
 
 * Port to Qt.labs.controls
 * Make the images installable: blocked by Calamares 1.x crash
+* Port XWayland integration to the new QtWaylandCompositor API
 
 ## Features not yet implemented
 
 * systemd idle inhibit/uninhibit
 * Set session as idle with systemd
 * User interface for missing system preferences applets
+* Network settings applet
