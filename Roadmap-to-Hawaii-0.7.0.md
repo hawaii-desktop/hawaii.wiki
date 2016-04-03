@@ -26,16 +26,18 @@ document that will be updated until this version is released.
 * Implement libinput absolute position motion
 * Improve present windows effect layout
 * Lock session turns the screen off
+* Set session as idle with systemd
 
 ## Features partially implemented
 
 * Port to Qt.labs.controls
 * Make the images installable: blocked by Calamares 1.x crash
 * Port XWayland integration to the new QtWaylandCompositor API
+* Qt Virtual Keyboard support
 
 ## Features not yet implemented
 
 * systemd idle inhibit/uninhibit
-* Set session as idle with systemd
 * User interface for missing system preferences applets
 * Network settings applet
+* Qt Virtual Keyboard packages
