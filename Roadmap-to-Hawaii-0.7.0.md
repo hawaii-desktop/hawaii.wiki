@@ -34,6 +34,7 @@ document that will be updated until this version is released.
 * Make the images installable: blocked by Calamares 1.x crash
 * Port XWayland integration to the new QtWaylandCompositor API
 * Qt Virtual Keyboard support
+* D-Bus activatable workspace applications
 
 ## Features not yet implemented
 
