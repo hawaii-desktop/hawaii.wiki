@@ -27,10 +27,10 @@ document that will be updated until this version is released.
 * Improve present windows effect layout
 * Lock session turns the screen off
 * Set session as idle with systemd
+* Port to Qt.labs.controls
 
 ## Features partially implemented
 
-* Port to Qt.labs.controls
 * Make the images installable: blocked by Calamares 1.x crash
 * Port XWayland integration to the new QtWaylandCompositor API
 * Qt Virtual Keyboard support
