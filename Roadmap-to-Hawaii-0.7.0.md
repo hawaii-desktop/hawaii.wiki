@@ -28,12 +28,12 @@ document that will be updated until this version is released.
 * Lock session turns the screen off
 * Set session as idle with systemd
 * Port to Qt.labs.controls
+* Qt Virtual Keyboard support
 
 ## Features partially implemented
 
 * Make the images installable: blocked by Calamares 1.x crash
 * Port XWayland integration to the new QtWaylandCompositor API
-* Qt Virtual Keyboard support
 * D-Bus activatable workspace applications
 
 ## Features not yet implemented
