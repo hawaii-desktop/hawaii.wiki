@@ -29,16 +29,13 @@ document that will be updated until this version is released.
 * Set session as idle with systemd
 * Port to Qt.labs.controls
 * Qt Virtual Keyboard support
+* D-Bus activatable workspace applications
+* systemd idle inhibit/uninhibit
 
 ## Features partially implemented
 
 * Make the images installable: blocked by Calamares 1.x crash
-* Port XWayland integration to the new QtWaylandCompositor API
-* D-Bus activatable workspace applications
 
 ## Features not yet implemented
 
-* systemd idle inhibit/uninhibit
-* User interface for missing system preferences applets
-* Network settings applet
 * Qt Virtual Keyboard packages
