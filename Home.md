@@ -46,6 +46,9 @@ The ultimate goal is also to made atomic upgrades and bundles be available to us
 
 * [Template for feature plans](Schedules Template)
 * **Planning**
+  * [[Roadmap to Hawaii 1.0.0|Roadmap to 1.0.0]]
+  * [[Roadmap to Hawaii 0.10.0|Roadmap to 0.10.0]]
+  * [[Roadmap to Hawaii 0.9.0|Roadmap to 0.9.0]]
   * [[Roadmap to Hawaii 0.8.0|Roadmap to 0.8.0]]
   * [[Roadmap to Hawaii 0.7.0]]
 
